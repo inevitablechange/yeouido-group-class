@@ -43,12 +43,13 @@
 
 <div class="frame"><section class="slide" data-p="" data-section="시작" data-title="오늘 할 일">
   <p class="path">오늘 할 일</p>
-  <h1>오늘은 네 가지를 해요</h1>
+  <h1>오늘은 다섯 가지를 해요</h1>
   <div class="cols c2 mt-l">
     <div class="card p1 edge-l"><h3 class="ac">① Claude 기초와 세팅</h3><p class="small sub">처음 쓰는 분도 오늘 실습을 따라올 수 있게 기본부터 맞춰요.</p></div>
     <div class="card p2 edge-l"><h3 class="ac">② 매일 카톡으로 오는 알림</h3><p class="small sub">관심 종목 시세와 뉴스를 매일 아침 카톡으로 받아요.</p></div>
     <div class="card p3 edge-l"><h3 class="ac">③ 어사이드</h3><p class="small sub">내가 로그인해 둔 사이트를 AI가 대신 확인해요.</p></div>
     <div class="card p1 edge-l"><h3 class="ac">④ 나만의 업무 도구</h3><p class="small sub">가계부, 일정 계산처럼 필요한 도구를 말로 만들어요.</p></div>
+    <div class="card p2 edge-l"><h3 class="ac">⑤ 내 주소로 배포</h3><p class="small sub">만든 도구를 GitHub와 Vercel로 올려 폰에서도 열어요.</p></div>
   </div>
 <div class="foot"><span>AI with Paul</span><span>3</span></div></section></div>
 
@@ -341,6 +342,88 @@
   </div>
 <div class="foot"><span>AI with Paul</span><span>29</span></div></section></div>
 
+<div class="frame"><section class="slide" data-p="4" data-section="④ 내 주소로 배포하기" data-title="GitHub와 Vercel">
+  <p class="path">④ 배포하기</p>
+  <h1>만든 도구를 내 주소로 열어요</h1>
+  <div class="flow mt">
+    <div class="node"><b>내 컴퓨터</b>Claude와 만든 파일</div>
+    <div class="arrow">›</div>
+    <div class="node"><b>GitHub</b>코드 보관소</div>
+    <div class="arrow">›</div>
+    <div class="node"><b>Vercel</b>공개 서버</div>
+    <div class="arrow">›</div>
+    <div class="node"><b>내 주소</b>폰·PC 어디서든</div>
+  </div>
+  <div class="cols c2 mt">
+    <div class="card"><h3>GitHub</h3><p class="small sub" style="margin:0">코드를 보관하고, 고칠 때마다 기록을 남겨요. 잘못 고쳐도 되돌릴 수 있어요.</p></div>
+    <div class="card"><h3>Vercel</h3><p class="small sub" style="margin:0">내 사이트를 세상에 보여 주는 서버예요. 개인 사이트는 무료로 충분해요.</p></div>
+  </div>
+  <p class="mt" style="font-size:36px"><mark>한 번 연결해 두면 GitHub에 올릴 때마다 사이트가 저절로 바뀌어요.</mark></p>
+<div class="foot"><span>AI with Paul</span><span>30</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="4" data-section="④ 내 주소로 배포하기" data-title="4-1 파일로 옮기기">
+  <p class="path">④ 배포하기 · 4-1 · 프롬프트</p>
+  <h1>Artifacts로 만든 도구를 폴더에 담아요</h1>
+  <ol class="steps compact mt">
+    <li>바탕화면에 <b>내도구</b> 폴더를 만들어요.</li>
+    <li>Artifacts 창 오른쪽 위에서 <b>다운로드</b>해 <b>내도구</b> 폴더에 넣어요.</li>
+    <li>Claude 앱 <b>Code 탭</b> → <b>Select folder</b>에서 <b>내도구</b>를 골라요.</li>
+  </ol>
+  <div class="prompt sm mt"><div class="prompt-head"><span>4-1 배포 준비</span><button class="copy" type="button" aria-label="4-1 배포 준비 프롬프트 복사">복사</button></div><pre>이 폴더의 도구를 index.html 하나로 바로 열리게 정리해줘.
+인터넷에 올릴 거라 개인정보나 비밀번호가 코드에 없는지도 확인해줘.</pre></div>
+<div class="foot"><span>AI with Paul</span><span>31</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="4" data-section="④ 내 주소로 배포하기" data-title="4-2 GitHub에 올리기">
+  <p class="path">④ 배포하기 · 4-2 GitHub · 프롬프트</p>
+  <h1>내 코드를 GitHub에 올려요</h1>
+  <p class="lead" style="font-size:32px"><a href="https://github.com/signup" target="_blank" rel="noopener"><code>github.com</code></a>에 먼저 무료로 가입해 둬요.</p>
+  <div class="prompt sm mt"><div class="prompt-head"><span>4-2 GitHub에 올리기</span><button class="copy" type="button" aria-label="4-2 GitHub에 올리기 프롬프트 복사">복사</button></div><pre>이 폴더를 내 GitHub에 새 저장소로 올려줘. 로그인이 필요하면 방법을 알려주고,
+공개·비공개는 먼저 물어봐줘.</pre></div>
+  <p class="prompt-note">비공개를 추천해요. 브라우저에 로그인 창이 뜨면 직접 로그인하고, 비밀번호는 Claude에게 알려주지 마세요.</p>
+<div class="foot"><span>AI with Paul</span><span>32</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="4" data-section="④ 내 주소로 배포하기" data-title="4-3 Vercel 연결">
+  <p class="path">④ 배포하기 · 4-3 Vercel</p>
+  <h1>Vercel에서 저장소를 연결해요</h1>
+  <ol class="steps mt">
+    <li><a href="https://vercel.com/signup" target="_blank" rel="noopener"><code>vercel.com</code></a> → <b>Continue with GitHub</b>로 가입해요.</li>
+    <li><b>Add New…</b> → <b>Project</b>를 눌러요.</li>
+    <li>방금 올린 저장소 옆 <b>Import</b>를 눌러요.</li>
+    <li>설정은 그대로 두고 <b>Deploy</b>. 1분쯤 기다려요.</li>
+    <li>나온 <code>저장소이름.vercel.app</code> 주소를 눌러 열어요.</li>
+  </ol>
+  <p class="mt sub">저장소가 목록에 없으면 <b>Configure GitHub App</b>에서 그 저장소 접근을 허용해요.</p>
+<div class="foot"><span>AI with Paul</span><span>33</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="4" data-section="④ 내 주소로 배포하기" data-title="고치고 다시 올리기">
+  <p class="path">④ 배포하기 · 고칠 때</p>
+  <h1>고친 뒤엔 GitHub에 올리기만 하면 돼요</h1>
+  <div class="flow mt-l">
+    <div class="node"><b>① 말로 고치기</b>Code 탭에서 캡처와 함께 고쳐 달라고 해요</div>
+    <div class="arrow">›</div>
+    <div class="node"><b>② 올리기</b>"고친 내용 GitHub에 올려줘"</div>
+    <div class="arrow">›</div>
+    <div class="node"><b>③ 자동 반영</b>1분쯤 뒤 내 주소에 바뀐 화면이 나와요</div>
+  </div>
+  <table class="t mt" style="font-size:26px">
+    <thead><tr><th>이럴 때</th><th>Claude에게</th></tr></thead>
+    <tbody>
+      <tr><td>배포가 실패했어요</td><td>"Vercel 배포 기록이야. 원인을 찾아서 고쳐줘" + 기록 붙여 넣기</td></tr>
+      <tr><td>고쳤는데 그대로예요</td><td>"고친 내용을 GitHub에 올렸는지 확인해줘"</td></tr>
+    </tbody>
+  </table>
+<div class="foot"><span>AI with Paul</span><span>34</span></div></section></div>
+
+<div class="frame"><section class="slide" data-p="4" data-section="④ 내 주소로 배포하기" data-title="체크포인트 배포">
+  <p class="path">④ 배포하기 · 체크포인트</p>
+  <h1>내 주소가 생겼어요</h1>
+  <ul class="checks compact mt" data-id="cp-deploy">
+    <li><span class="box">✓</span><div><b>휴대폰으로 열기</b><span>내 주소를 휴대폰 브라우저에서 열어 봐요.</span></div></li>
+    <li><span class="box">✓</span><div><b>자동 반영</b><span>문구 하나를 고쳐 GitHub에 올리고, 사이트가 바뀌는지 봐요.</span></div></li>
+    <li><span class="box">✓</span><div><b>공유</b><span>옆 사람에게 주소를 보내 열어 보게 해요.</span></div></li>
+  </ul>
+  <p class="mt sub">가계부처럼 입력한 기록은 그 기기 브라우저에만 저장돼요. 주소를 알아도 다른 사람은 내 기록을 볼 수 없어요.</p>
+<div class="foot"><span>AI with Paul</span><span>35</span></div></section></div>
 <div class="frame"><section class="slide" data-p="" data-section="마무리" data-title="하네스 설정">
   <p class="path">한 걸음 더 · 경험자용</p>
   <h1>하네스 설정은 미리 깔아 두는 규칙이에요</h1>
@@ -355,7 +438,7 @@
     </tbody>
   </table>
   <p class="mt sub">규칙과 스킬은 Claude가 판단해서 따르고, 훅과 권한은 반드시 지켜지게 강제해요.</p>
-<div class="foot"><span>AI with Paul</span><span>30</span></div></section></div>
+<div class="foot"><span>AI with Paul</span><span>36</span></div></section></div>
 
 <div class="frame"><section class="slide" data-p="" data-section="마무리" data-title="오늘 배운 것 정리">
   <p class="path">마무리</p>
@@ -367,10 +450,11 @@
       <tr><td>커넥터·스킬·예약</td><td>매일 관심 종목 카톡 알림</td><td>업계 뉴스, 경쟁사 소식 브리핑</td></tr>
       <tr><td>어사이드</td><td>로그인한 사이트 대신 확인</td><td>메일 정리, 사내 시스템 확인</td></tr>
       <tr><td>Artifacts</td><td>나만의 업무 도구</td><td>가계부, 일정 계산기, 체크리스트</td></tr>
+      <tr><td>GitHub·Vercel</td><td>내 도구 주소</td><td>홈페이지, 포트폴리오</td></tr>
     </tbody>
   </table>
   <p class="mt" style="font-size:36px"><mark>기준은 스킬로, 연결은 커넥터로, 시간은 예약으로.</mark></p>
-<div class="foot"><span>AI with Paul</span><span>31</span></div></section></div>
+<div class="foot"><span>AI with Paul</span><span>37</span></div></section></div>
 
 <div class="frame"><section class="slide" data-p="" data-section="마무리" data-title="질문과 마무리">
   <p class="path">Q&amp;A</p>
@@ -380,10 +464,10 @@
     <div class="card"><h3>프롬프트 다시 가져가기</h3><p class="small">이 주소 뒤에 <code>/prompts</code>를 붙이면 프롬프트 모음이 열려요.</p></div>
     <div class="card"><h3>슬라이드 다시 보기</h3><p class="small">같은 주소에서 S 키를 누르면 스크롤로 훑어볼 수 있어요.</p></div>
   </div>
-<div class="foot"><span>AI with Paul</span><span>32</span></div></section></div>
+<div class="foot"><span>AI with Paul</span><span>38</span></div></section></div>
 <div class="frame"><section class="slide" data-p="" data-section="마무리" data-title="친구 추가와 후기">
   <p class="path">마무리</p><h1 style="margin-top:10px">오늘 수고 많으셨어요</h1><p class="lead">휴대폰 카메라로 찍어 주세요. 마지막으로 두 가지만 부탁드려요.</p><div style="display:flex;gap:48px;justify-content:center;margin-top:36px"><div style="flex:1;max-width:520px;background:#fff;border:2px solid #e4e7ec;border-radius:36px;padding:40px 40px 36px;text-align:center"><div style="width:300px;margin:0 auto"><svg style="width:100%;height:auto;display:block" width="296" height="296" class="segno"><g transform="scale(8)"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#14213f" d="M2 2.5h7m2 0h1m4 0h1m1 0h1m1 0h3m2 0h2m1 0h7m-33 1h1m5 0h1m2 0h4m2 0h2m1 0h1m3 0h1m3 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h1m3 0h1m2 0h4m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h2m5 0h1m5 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h1m2 0h3m1 0h1m4 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h3m1 0h2m4 0h1m3 0h1m3 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m1 0h1m5 0h1m3 0h2m2 0h1m-25 1h1m1 0h5m3 0h4m3 0h1m2 0h1m1 0h1m3 0h5m-30 1h2m2 0h1m1 0h2m3 0h2m2 0h2m1 0h2m2 0h1m2 0h2m1 0h2m1 0h1m-33 1h2m3 0h2m2 0h2m1 0h4m1 0h1m3 0h2m2 0h2m1 0h1m1 0h2m-30 1h1m2 0h1m4 0h4m2 0h3m2 0h6m1 0h4m-32 1h1m1 0h1m3 0h2m1 0h2m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h1m2 0h3m2 0h1m-33 1h3m2 0h1m1 0h1m3 0h1m1 0h1m1 0h1m2 0h4m1 0h1m2 0h1m2 0h1m1 0h2m-32 1h3m1 0h2m1 0h1m1 0h2m3 0h2m4 0h1m3 0h3m3 0h1m-31 1h3m1 0h1m3 0h3m3 0h1m3 0h8m2 0h2m-30 1h1m2 0h5m1 0h2m1 0h3m1 0h1m1 0h1m2 0h2m1 0h1m1 0h2m3 0h1m-33 1h5m2 0h1m2 0h1m3 0h1m3 0h4m1 0h1m2 0h2m1 0h2m1 0h1m-33 1h2m3 0h2m1 0h3m1 0h1m1 0h3m1 0h1m3 0h1m2 0h4m1 0h2m-32 1h4m3 0h2m2 0h1m1 0h2m1 0h1m3 0h2m2 0h7m-29 1h1m2 0h2m1 0h5m5 0h1m3 0h1m1 0h2m2 0h2m1 0h2m-33 1h3m1 0h2m3 0h2m1 0h1m2 0h3m1 0h2m1 0h2m2 0h1m5 0h1m-33 1h1m4 0h2m1 0h5m7 0h2m6 0h2m1 0h1m-32 1h1m2 0h3m2 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h3m1 0h3m1 0h3m-31 1h1m3 0h4m2 0h2m2 0h1m2 0h2m1 0h1m1 0h1m1 0h6m1 0h1m-24 1h2m2 0h1m1 0h1m1 0h7m1 0h1m3 0h1m1 0h1m1 0h1m-33 1h7m2 0h1m2 0h1m2 0h3m2 0h1m2 0h2m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m1 0h1m1 0h1m3 0h1m2 0h2m2 0h1m1 0h2m3 0h5m-33 1h1m1 0h3m1 0h1m1 0h4m3 0h2m2 0h1m2 0h1m1 0h6m1 0h2m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h1m3 0h1m1 0h5m2 0h2m2 0h1m1 0h3m-33 1h1m1 0h3m1 0h1m1 0h3m1 0h6m2 0h1m1 0h2m2 0h2m1 0h1m-30 1h1m5 0h1m2 0h1m2 0h1m2 0h1m2 0h1m2 0h2m3 0h1m1 0h1m1 0h1m-31 1h7m1 0h2m2 0h2m1 0h1m1 0h1m1 0h1m2 0h6m3 0h1"/></g></svg></div><h3 style="margin:28px 0 0;font-size:38px;letter-spacing:-.02em">카톡 채널 친구 추가</h3><p style="margin:12px 0 0;font-size:24px;line-height:1.5;color:#6b7280">수업 뒤 질문, 다음 수업 소식을 여기로 보내 드려요</p></div><div style="flex:1;max-width:520px;background:#fff;border:2px solid #e4e7ec;border-radius:36px;padding:40px 40px 36px;text-align:center"><div style="width:300px;margin:0 auto"><svg style="width:100%;height:auto;display:block" width="296" height="296" class="segno"><g transform="scale(8)"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#14213f" d="M2 2.5h7m3 0h2m1 0h1m2 0h1m1 0h3m2 0h2m1 0h7m-33 1h1m5 0h1m1 0h1m1 0h9m1 0h5m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h5m1 0h1m1 0h2m3 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h1m3 0h1m1 0h1m1 0h1m4 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m4 0h1m3 0h1m1 0h3m1 0h2m3 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m5 0h3m1 0h1m2 0h3m2 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-23 1h2m2 0h5m1 0h1m-20 1h3m1 0h2m6 0h1m1 0h4m1 0h2m2 0h1m5 0h2m-32 1h1m1 0h1m1 0h1m3 0h1m4 0h1m2 0h1m2 0h3m1 0h1m2 0h2m1 0h2m1 0h1m-33 1h1m1 0h2m2 0h1m1 0h5m1 0h1m1 0h1m1 0h1m1 0h1m1 0h4m1 0h3m1 0h2m-32 1h1m1 0h2m3 0h2m1 0h2m2 0h2m1 0h2m2 0h2m2 0h2m1 0h1m1 0h2m-32 1h1m1 0h6m5 0h1m3 0h2m2 0h1m2 0h1m1 0h3m1 0h2m-33 1h2m2 0h1m5 0h3m1 0h1m1 0h1m2 0h1m4 0h1m4 0h1m1 0h1m-31 1h3m1 0h2m1 0h4m2 0h2m2 0h2m2 0h1m1 0h1m1 0h1m2 0h2m-30 1h2m2 0h1m1 0h1m5 0h5m1 0h9m1 0h2m-30 1h4m1 0h2m1 0h2m2 0h3m1 0h2m1 0h3m1 0h3m1 0h3m-29 1h1m1 0h1m3 0h2m3 0h1m1 0h3m2 0h7m1 0h2m1 0h2m-31 1h2m1 0h3m5 0h4m1 0h1m3 0h1m2 0h4m1 0h1m-28 1h2m3 0h3m1 0h6m4 0h2m2 0h1m1 0h1m3 0h1m-32 1h2m2 0h2m3 0h4m2 0h7m4 0h1m1 0h2m1 0h1m-33 1h1m3 0h2m4 0h2m2 0h3m2 0h2m2 0h1m2 0h1m2 0h1m2 0h1m-29 1h4m1 0h1m1 0h1m3 0h2m6 0h1m2 0h3m1 0h3m-32 1h5m1 0h3m3 0h1m1 0h2m1 0h3m2 0h2m1 0h1m4 0h2m-33 1h1m5 0h2m1 0h3m1 0h2m5 0h1m1 0h7m2 0h2m-25 1h1m2 0h2m1 0h2m2 0h2m1 0h4m3 0h2m-30 1h7m2 0h1m1 0h2m1 0h1m4 0h3m1 0h2m1 0h1m1 0h1m-29 1h1m5 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m4 0h4m3 0h4m-32 1h1m1 0h3m1 0h1m2 0h3m2 0h2m2 0h11m1 0h3m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h2m1 0h1m6 0h1m1 0h4m-33 1h1m1 0h3m1 0h1m1 0h4m1 0h1m1 0h3m4 0h2m2 0h2m-28 1h1m5 0h1m1 0h4m1 0h4m2 0h2m1 0h3m2 0h2m3 0h1m-33 1h7m2 0h1m1 0h1m2 0h1m3 0h2m1 0h1m1 0h1m4 0h1m1 0h1"/></g></svg></div><h3 style="margin:28px 0 0;font-size:38px;letter-spacing:-.02em">후기 남기기</h3><p style="margin:12px 0 0;font-size:24px;line-height:1.5;color:#6b7280">30초면 돼요. 다음에 오실 분들께 큰 도움이 돼요</p></div></div><p class="sub" style="margin-top:22px;text-align:center">카카오톡 채널 “에이아이위드폴” · class.aiwithpaul.co.kr</p>
-<div class="foot"><span>AI with Paul</span><span>33</span></div></section></div>
+<div class="foot"><span>AI with Paul</span><span>39</span></div></section></div>
 </main>
 <button class="edge l" id="edge-l" aria-label="이전 슬라이드"></button>
 <button class="edge r" id="edge-r" aria-label="다음 슬라이드"></button>
