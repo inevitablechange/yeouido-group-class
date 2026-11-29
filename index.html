@@ -80,7 +80,7 @@
   <div class="cols c2 mt-l">
     <div class="card"><h3>채팅창</h3><p class="small">질문과 자료를 자유롭게 입력하는 기본 대화 공간이에요.</p></div>
     <div class="card tint p2"><h3 class="ac">프로젝트</h3><p class="small">같은 주제의 대화·파일·지침을 한곳에 모아요.</p></div>
-    <div class="card"><h3>Artifacts</h3><p class="small">문서·표·웹 화면 결과물을 별도 창에서 보여줘요. 오늘 업무 도구도 여기서 만들어요.</p></div>
+    <div class="card"><h3>Artifacts</h3><p class="small">문서·표·웹 화면 결과물을 별도 창에서 보여줘요. 대화하면서 바로 결과를 볼 때 좋아요.</p></div>
     <div class="card"><h3>코워크</h3><p class="small">내 컴퓨터에서 직접 일하고, 정해진 시간에 알아서 돌게 할 수 있어요.</p></div>
   </div>
 <div class="foot"><span>AI with Paul</span><span>6</span></div></section></div>
@@ -325,10 +325,14 @@
 
 <div class="frame"><section class="slide" data-p="3" data-section="③ 나만의 업무 도구" data-title="직접 만들어 보기">
   <p class="path">실습 3 · 3-1 만들기 · 프롬프트</p>
-  <h1>내가 쓸 도구를 하나 만들어요</h1>
-  <div class="prompt sm mt"><div class="prompt-head"><span>3-1 업무 도구 만들기</span><button class="copy" type="button" aria-label="3-1 업무 도구 만들기 프롬프트 복사">복사</button></div><pre>[만들고 싶은 도구]를 웹 화면으로 만들고 싶어.
+  <h1>내가 쓸 도구를 폴더에 바로 만들어요</h1>
+  <ol class="steps compact mt">
+    <li>바탕화면에 <b>내도구</b> 폴더를 만들어요.</li>
+    <li>Claude 앱 <b>Code 탭</b> → <b>Select folder</b>에서 <b>내도구</b>를 골라요.</li>
+  </ol>
+  <div class="prompt sm mt"><div class="prompt-head"><span>3-1 업무 도구 만들기</span><button class="copy" type="button" aria-label="3-1 업무 도구 만들기 프롬프트 복사">복사</button></div><pre>[만들고 싶은 도구]를 이 폴더에 index.html로 만들어줘.
 바로 만들지 말고 필요한 걸 먼저 하나씩 물어봐줘.</pre></div>
-  <p class="prompt-note">예: "금액을 입력하면 자동으로 쌓이는 가계부", "시작일과 기간을 넣으면 마감일이 나오는 일정 계산기". 질문에 답하고 나면 Artifacts 창에 화면이 생겨요.</p>
+  <p class="prompt-note">예: "금액을 입력하면 자동으로 쌓이는 가계부", "시작일과 기간을 넣으면 마감일이 나오는 일정 계산기". 다 되면 <b>index.html</b>을 더블클릭해 크롬으로 열어 봐요.</p>
 <div class="foot"><span>AI with Paul</span><span>28</span></div></section></div>
 
 <div class="frame"><section class="slide" data-p="3" data-section="③ 나만의 업무 도구" data-title="구체적으로 고쳐 달라고 하기">
@@ -361,29 +365,17 @@
   <p class="mt" style="font-size:36px"><mark>한 번 연결해 두면 GitHub에 올릴 때마다 사이트가 저절로 바뀌어요.</mark></p>
 <div class="foot"><span>AI with Paul</span><span>30</span></div></section></div>
 
-<div class="frame"><section class="slide" data-p="4" data-section="④ 내 주소로 배포하기" data-title="4-1 파일로 옮기기">
-  <p class="path">④ 배포하기 · 4-1 · 프롬프트</p>
-  <h1>Artifacts로 만든 도구를 폴더에 담아요</h1>
-  <ol class="steps compact mt">
-    <li>바탕화면에 <b>내도구</b> 폴더를 만들어요.</li>
-    <li>Artifacts 창 오른쪽 위에서 <b>다운로드</b>해 <b>내도구</b> 폴더에 넣어요.</li>
-    <li>Claude 앱 <b>Code 탭</b> → <b>Select folder</b>에서 <b>내도구</b>를 골라요.</li>
-  </ol>
-  <div class="prompt sm mt"><div class="prompt-head"><span>4-1 배포 준비</span><button class="copy" type="button" aria-label="4-1 배포 준비 프롬프트 복사">복사</button></div><pre>이 폴더의 도구를 index.html 하나로 바로 열리게 정리해줘.
-인터넷에 올릴 거라 개인정보나 비밀번호가 코드에 없는지도 확인해줘.</pre></div>
-<div class="foot"><span>AI with Paul</span><span>31</span></div></section></div>
-
-<div class="frame"><section class="slide" data-p="4" data-section="④ 내 주소로 배포하기" data-title="4-2 GitHub에 올리기">
-  <p class="path">④ 배포하기 · 4-2 GitHub · 프롬프트</p>
+<div class="frame"><section class="slide" data-p="4" data-section="④ 내 주소로 배포하기" data-title="4-1 GitHub에 올리기">
+  <p class="path">④ 배포하기 · 4-1 GitHub · 프롬프트</p>
   <h1>내 코드를 GitHub에 올려요</h1>
   <p class="lead" style="font-size:32px"><a href="https://github.com/signup" target="_blank" rel="noopener"><code>github.com</code></a>에 먼저 무료로 가입해 둬요.</p>
-  <div class="prompt sm mt"><div class="prompt-head"><span>4-2 GitHub에 올리기</span><button class="copy" type="button" aria-label="4-2 GitHub에 올리기 프롬프트 복사">복사</button></div><pre>이 폴더를 내 GitHub에 새 저장소로 올려줘. 로그인이 필요하면 방법을 알려주고,
-공개·비공개는 먼저 물어봐줘.</pre></div>
+  <div class="prompt sm mt"><div class="prompt-head"><span>4-1 GitHub에 올리기</span><button class="copy" type="button" aria-label="4-1 GitHub에 올리기 프롬프트 복사">복사</button></div><pre>이 폴더를 내 GitHub에 새 저장소로 올려줘. 올리기 전에 개인정보가 코드에 없는지 확인하고,
+로그인이 필요하면 방법을 알려줘. 공개·비공개는 먼저 물어봐줘.</pre></div>
   <p class="prompt-note">비공개를 추천해요. 브라우저에 로그인 창이 뜨면 직접 로그인하고, 비밀번호는 Claude에게 알려주지 마세요.</p>
-<div class="foot"><span>AI with Paul</span><span>32</span></div></section></div>
+<div class="foot"><span>AI with Paul</span><span>31</span></div></section></div>
 
-<div class="frame"><section class="slide" data-p="4" data-section="④ 내 주소로 배포하기" data-title="4-3 Vercel 연결">
-  <p class="path">④ 배포하기 · 4-3 Vercel</p>
+<div class="frame"><section class="slide" data-p="4" data-section="④ 내 주소로 배포하기" data-title="4-2 Vercel 연결">
+  <p class="path">④ 배포하기 · 4-2 Vercel</p>
   <h1>Vercel에서 저장소를 연결해요</h1>
   <ol class="steps mt">
     <li><a href="https://vercel.com/signup" target="_blank" rel="noopener"><code>vercel.com</code></a> → <b>Continue with GitHub</b>로 가입해요.</li>
@@ -393,13 +385,13 @@
     <li>나온 <code>저장소이름.vercel.app</code> 주소를 눌러 열어요.</li>
   </ol>
   <p class="mt sub">저장소가 목록에 없으면 <b>Configure GitHub App</b>에서 그 저장소 접근을 허용해요.</p>
-<div class="foot"><span>AI with Paul</span><span>33</span></div></section></div>
+<div class="foot"><span>AI with Paul</span><span>32</span></div></section></div>
 
 <div class="frame"><section class="slide" data-p="4" data-section="④ 내 주소로 배포하기" data-title="고치고 다시 올리기">
   <p class="path">④ 배포하기 · 고칠 때</p>
   <h1>고친 뒤엔 GitHub에 올리기만 하면 돼요</h1>
   <div class="flow mt-l">
-    <div class="node"><b>① 말로 고치기</b>Code 탭에서 캡처와 함께 고쳐 달라고 해요</div>
+    <div class="node"><b>① 말로 고치기</b>같은 Code 탭에서 캡처와 함께 고쳐 달라고 해요</div>
     <div class="arrow">›</div>
     <div class="node"><b>② 올리기</b>"고친 내용 GitHub에 올려줘"</div>
     <div class="arrow">›</div>
@@ -412,7 +404,7 @@
       <tr><td>고쳤는데 그대로예요</td><td>"고친 내용을 GitHub에 올렸는지 확인해줘"</td></tr>
     </tbody>
   </table>
-<div class="foot"><span>AI with Paul</span><span>34</span></div></section></div>
+<div class="foot"><span>AI with Paul</span><span>33</span></div></section></div>
 
 <div class="frame"><section class="slide" data-p="4" data-section="④ 내 주소로 배포하기" data-title="체크포인트 배포">
   <p class="path">④ 배포하기 · 체크포인트</p>
@@ -423,7 +415,7 @@
     <li><span class="box">✓</span><div><b>공유</b><span>옆 사람에게 주소를 보내 열어 보게 해요.</span></div></li>
   </ul>
   <p class="mt sub">가계부처럼 입력한 기록은 그 기기 브라우저에만 저장돼요. 주소를 알아도 다른 사람은 내 기록을 볼 수 없어요.</p>
-<div class="foot"><span>AI with Paul</span><span>35</span></div></section></div>
+<div class="foot"><span>AI with Paul</span><span>34</span></div></section></div>
 <div class="frame"><section class="slide" data-p="" data-section="마무리" data-title="하네스 설정">
   <p class="path">한 걸음 더 · 경험자용</p>
   <h1>하네스 설정은 미리 깔아 두는 규칙이에요</h1>
@@ -438,7 +430,7 @@
     </tbody>
   </table>
   <p class="mt sub">규칙과 스킬은 Claude가 판단해서 따르고, 훅과 권한은 반드시 지켜지게 강제해요.</p>
-<div class="foot"><span>AI with Paul</span><span>36</span></div></section></div>
+<div class="foot"><span>AI with Paul</span><span>35</span></div></section></div>
 
 <div class="frame"><section class="slide" data-p="" data-section="마무리" data-title="오늘 배운 것 정리">
   <p class="path">마무리</p>
@@ -449,12 +441,12 @@
       <tr><td>프로젝트·지침</td><td>업무 자동화 프로젝트</td><td>보고서 양식, 메일 답장 말투</td></tr>
       <tr><td>커넥터·스킬·예약</td><td>매일 관심 종목 카톡 알림</td><td>업계 뉴스, 경쟁사 소식 브리핑</td></tr>
       <tr><td>어사이드</td><td>로그인한 사이트 대신 확인</td><td>메일 정리, 사내 시스템 확인</td></tr>
-      <tr><td>Artifacts</td><td>나만의 업무 도구</td><td>가계부, 일정 계산기, 체크리스트</td></tr>
+      <tr><td>Code 탭</td><td>나만의 업무 도구</td><td>가계부, 일정 계산기, 체크리스트</td></tr>
       <tr><td>GitHub·Vercel</td><td>내 도구 주소</td><td>홈페이지, 포트폴리오</td></tr>
     </tbody>
   </table>
   <p class="mt" style="font-size:36px"><mark>기준은 스킬로, 연결은 커넥터로, 시간은 예약으로.</mark></p>
-<div class="foot"><span>AI with Paul</span><span>37</span></div></section></div>
+<div class="foot"><span>AI with Paul</span><span>36</span></div></section></div>
 
 <div class="frame"><section class="slide" data-p="" data-section="마무리" data-title="질문과 마무리">
   <p class="path">Q&amp;A</p>
@@ -464,10 +456,10 @@
     <div class="card"><h3>프롬프트 다시 가져가기</h3><p class="small">이 주소 뒤에 <code>/prompts</code>를 붙이면 프롬프트 모음이 열려요.</p></div>
     <div class="card"><h3>슬라이드 다시 보기</h3><p class="small">같은 주소에서 S 키를 누르면 스크롤로 훑어볼 수 있어요.</p></div>
   </div>
-<div class="foot"><span>AI with Paul</span><span>38</span></div></section></div>
+<div class="foot"><span>AI with Paul</span><span>37</span></div></section></div>
 <div class="frame"><section class="slide" data-p="" data-section="마무리" data-title="친구 추가와 후기">
   <p class="path">마무리</p><h1 style="margin-top:10px">오늘 수고 많으셨어요</h1><p class="lead">휴대폰 카메라로 찍어 주세요. 마지막으로 두 가지만 부탁드려요.</p><div style="display:flex;gap:48px;justify-content:center;margin-top:36px"><div style="flex:1;max-width:520px;background:#fff;border:2px solid #e4e7ec;border-radius:36px;padding:40px 40px 36px;text-align:center"><div style="width:300px;margin:0 auto"><svg style="width:100%;height:auto;display:block" width="296" height="296" class="segno"><g transform="scale(8)"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#14213f" d="M2 2.5h7m2 0h1m4 0h1m1 0h1m1 0h3m2 0h2m1 0h7m-33 1h1m5 0h1m2 0h4m2 0h2m1 0h1m3 0h1m3 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h1m3 0h1m2 0h4m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h2m5 0h1m5 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h1m2 0h3m1 0h1m4 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h3m1 0h2m4 0h1m3 0h1m3 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m1 0h1m5 0h1m3 0h2m2 0h1m-25 1h1m1 0h5m3 0h4m3 0h1m2 0h1m1 0h1m3 0h5m-30 1h2m2 0h1m1 0h2m3 0h2m2 0h2m1 0h2m2 0h1m2 0h2m1 0h2m1 0h1m-33 1h2m3 0h2m2 0h2m1 0h4m1 0h1m3 0h2m2 0h2m1 0h1m1 0h2m-30 1h1m2 0h1m4 0h4m2 0h3m2 0h6m1 0h4m-32 1h1m1 0h1m3 0h2m1 0h2m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h1m2 0h3m2 0h1m-33 1h3m2 0h1m1 0h1m3 0h1m1 0h1m1 0h1m2 0h4m1 0h1m2 0h1m2 0h1m1 0h2m-32 1h3m1 0h2m1 0h1m1 0h2m3 0h2m4 0h1m3 0h3m3 0h1m-31 1h3m1 0h1m3 0h3m3 0h1m3 0h8m2 0h2m-30 1h1m2 0h5m1 0h2m1 0h3m1 0h1m1 0h1m2 0h2m1 0h1m1 0h2m3 0h1m-33 1h5m2 0h1m2 0h1m3 0h1m3 0h4m1 0h1m2 0h2m1 0h2m1 0h1m-33 1h2m3 0h2m1 0h3m1 0h1m1 0h3m1 0h1m3 0h1m2 0h4m1 0h2m-32 1h4m3 0h2m2 0h1m1 0h2m1 0h1m3 0h2m2 0h7m-29 1h1m2 0h2m1 0h5m5 0h1m3 0h1m1 0h2m2 0h2m1 0h2m-33 1h3m1 0h2m3 0h2m1 0h1m2 0h3m1 0h2m1 0h2m2 0h1m5 0h1m-33 1h1m4 0h2m1 0h5m7 0h2m6 0h2m1 0h1m-32 1h1m2 0h3m2 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h3m1 0h3m1 0h3m-31 1h1m3 0h4m2 0h2m2 0h1m2 0h2m1 0h1m1 0h1m1 0h6m1 0h1m-24 1h2m2 0h1m1 0h1m1 0h7m1 0h1m3 0h1m1 0h1m1 0h1m-33 1h7m2 0h1m2 0h1m2 0h3m2 0h1m2 0h2m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m1 0h1m1 0h1m3 0h1m2 0h2m2 0h1m1 0h2m3 0h5m-33 1h1m1 0h3m1 0h1m1 0h4m3 0h2m2 0h1m2 0h1m1 0h6m1 0h2m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h1m3 0h1m1 0h5m2 0h2m2 0h1m1 0h3m-33 1h1m1 0h3m1 0h1m1 0h3m1 0h6m2 0h1m1 0h2m2 0h2m1 0h1m-30 1h1m5 0h1m2 0h1m2 0h1m2 0h1m2 0h1m2 0h2m3 0h1m1 0h1m1 0h1m-31 1h7m1 0h2m2 0h2m1 0h1m1 0h1m1 0h1m2 0h6m3 0h1"/></g></svg></div><h3 style="margin:28px 0 0;font-size:38px;letter-spacing:-.02em">카톡 채널 친구 추가</h3><p style="margin:12px 0 0;font-size:24px;line-height:1.5;color:#6b7280">수업 뒤 질문, 다음 수업 소식을 여기로 보내 드려요</p></div><div style="flex:1;max-width:520px;background:#fff;border:2px solid #e4e7ec;border-radius:36px;padding:40px 40px 36px;text-align:center"><div style="width:300px;margin:0 auto"><svg style="width:100%;height:auto;display:block" width="296" height="296" class="segno"><g transform="scale(8)"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#14213f" d="M2 2.5h7m3 0h2m1 0h1m2 0h1m1 0h3m2 0h2m1 0h7m-33 1h1m5 0h1m1 0h1m1 0h9m1 0h5m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h5m1 0h1m1 0h2m3 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h1m3 0h1m1 0h1m1 0h1m4 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m4 0h1m3 0h1m1 0h3m1 0h2m3 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m5 0h3m1 0h1m2 0h3m2 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-23 1h2m2 0h5m1 0h1m-20 1h3m1 0h2m6 0h1m1 0h4m1 0h2m2 0h1m5 0h2m-32 1h1m1 0h1m1 0h1m3 0h1m4 0h1m2 0h1m2 0h3m1 0h1m2 0h2m1 0h2m1 0h1m-33 1h1m1 0h2m2 0h1m1 0h5m1 0h1m1 0h1m1 0h1m1 0h1m1 0h4m1 0h3m1 0h2m-32 1h1m1 0h2m3 0h2m1 0h2m2 0h2m1 0h2m2 0h2m2 0h2m1 0h1m1 0h2m-32 1h1m1 0h6m5 0h1m3 0h2m2 0h1m2 0h1m1 0h3m1 0h2m-33 1h2m2 0h1m5 0h3m1 0h1m1 0h1m2 0h1m4 0h1m4 0h1m1 0h1m-31 1h3m1 0h2m1 0h4m2 0h2m2 0h2m2 0h1m1 0h1m1 0h1m2 0h2m-30 1h2m2 0h1m1 0h1m5 0h5m1 0h9m1 0h2m-30 1h4m1 0h2m1 0h2m2 0h3m1 0h2m1 0h3m1 0h3m1 0h3m-29 1h1m1 0h1m3 0h2m3 0h1m1 0h3m2 0h7m1 0h2m1 0h2m-31 1h2m1 0h3m5 0h4m1 0h1m3 0h1m2 0h4m1 0h1m-28 1h2m3 0h3m1 0h6m4 0h2m2 0h1m1 0h1m3 0h1m-32 1h2m2 0h2m3 0h4m2 0h7m4 0h1m1 0h2m1 0h1m-33 1h1m3 0h2m4 0h2m2 0h3m2 0h2m2 0h1m2 0h1m2 0h1m2 0h1m-29 1h4m1 0h1m1 0h1m3 0h2m6 0h1m2 0h3m1 0h3m-32 1h5m1 0h3m3 0h1m1 0h2m1 0h3m2 0h2m1 0h1m4 0h2m-33 1h1m5 0h2m1 0h3m1 0h2m5 0h1m1 0h7m2 0h2m-25 1h1m2 0h2m1 0h2m2 0h2m1 0h4m3 0h2m-30 1h7m2 0h1m1 0h2m1 0h1m4 0h3m1 0h2m1 0h1m1 0h1m-29 1h1m5 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m4 0h4m3 0h4m-32 1h1m1 0h3m1 0h1m2 0h3m2 0h2m2 0h11m1 0h3m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h2m1 0h1m6 0h1m1 0h4m-33 1h1m1 0h3m1 0h1m1 0h4m1 0h1m1 0h3m4 0h2m2 0h2m-28 1h1m5 0h1m1 0h4m1 0h4m2 0h2m1 0h3m2 0h2m3 0h1m-33 1h7m2 0h1m1 0h1m2 0h1m3 0h2m1 0h1m1 0h1m4 0h1m1 0h1"/></g></svg></div><h3 style="margin:28px 0 0;font-size:38px;letter-spacing:-.02em">후기 남기기</h3><p style="margin:12px 0 0;font-size:24px;line-height:1.5;color:#6b7280">30초면 돼요. 다음에 오실 분들께 큰 도움이 돼요</p></div></div><p class="sub" style="margin-top:22px;text-align:center">카카오톡 채널 “에이아이위드폴” · class.aiwithpaul.co.kr</p>
-<div class="foot"><span>AI with Paul</span><span>39</span></div></section></div>
+<div class="foot"><span>AI with Paul</span><span>38</span></div></section></div>
 </main>
 <button class="edge l" id="edge-l" aria-label="이전 슬라이드"></button>
 <button class="edge r" id="edge-r" aria-label="다음 슬라이드"></button>
